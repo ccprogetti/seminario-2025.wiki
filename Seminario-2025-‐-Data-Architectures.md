@@ -4,7 +4,7 @@
 ## Creare un nuovo notebook con AI Gemini
 `File -> new notebook in drive`
 
-**Prompt: **
+**Prompt:**
 
 `Visualizza in tabella il file csv https://datasets-documentation.s3.eu-west-3.amazonaws.com/1brc/stations.csv`
 `Aggiungi una cella che spiega cosa hai fatto`
