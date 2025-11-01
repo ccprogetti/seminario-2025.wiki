@@ -10,5 +10,7 @@
 `Aggiungi una cella che spiega cosa hai fatto`
 `La cella deve essere all'inizio`
 `Usa gli header e il separatore «,»`
-
 Run
+
+**Prompt 2:**
+`filtra la stazione di Rome`
