@@ -14,3 +14,15 @@ Run
 
 **Prompt 2:**
 `filtra la stazione di Rome`
+
+
+# Query finale per verifica delle performance
+`
+SELECT city,
+	min(temperature),
+	avg(temperature),
+	max(temperature)
+FROM weather
+GROUP BY city
+ORDER BY city ASC
+`
