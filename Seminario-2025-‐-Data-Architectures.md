@@ -28,8 +28,8 @@ ORDER BY city ASC
 `
 # Esempi notebook python
 
-* [Notebook per generare 1 bilion records](https://colab.research.google.com/drive/1bBcEOORecF-2Bh-iMR_WE6MFZFd2uGRX?usp=copy)
-* [Notebook completo](https://colab.research.google.com/drive/1-FjwDyx6MxDDUBEG6AMt2m7UO8-e8Msp)
+* [Notebook per creare la tabella con i dati (seminario.ipynb)](https://colab.research.google.com/drive/1-FjwDyx6MxDDUBEG6AMt2m7UO8-e8Msp)
+* [Notebook per generare 1 bilion records (generate-1bln-records.ipynb)](https://colab.research.google.com/drive/1bBcEOORecF-2Bh-iMR_WE6MFZFd2uGRX?usp=copy)
 
 # Clickhouse
 ## Registrazione 
